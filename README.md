@@ -5,3 +5,10 @@ My name: Alejandro Gustavo Sabatini
 
 I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Cognitive Psychology (UBA). I am currently expanding my skill set by learning Python to apply data analysis, automation, and cognitive modeling in the healthcare field. I am also jointly addressing programming development with Artificial Intelligence, that is, with Agents, within [OpenCode](https://opencode.ai/)
 
+**___________________________________________________________________________________________________________________
+
+Hola, hay alguien por alli? 👋
+Mi nombre: Alejandro Gustavo Sabatini
+
+👨‍⚕️ Sobre mí
+Soy Médico (UBA) con una Maestría en Neonatología (UCV) y una Maestría en Psicología Cognitiva (UBA). Actualmente estoy ampliando mis habilidades aprendiendo Python para aplicar análisis de datos, automatización y modelos cognitivos en el campo de la salud. Ademas estoy abordando conjuntamente el desarrollo de programación con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode](https://opencode.ai/es)
