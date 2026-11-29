@@ -1,3 +1,5 @@
+<img width="80" height="42" alt="image" src="https://github.com/user-attachments/assets/c3b2f412-b44b-4e48-a3b4-06352a0b3c35" />
+
 ## Hi there 👋
 My name: Alejandro Gustavo Sabatini
 
