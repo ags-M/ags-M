@@ -15,5 +15,6 @@ Hola, hay alguien por alli? 👋
 
 Mi nombre: Alejandro Gustavo Sabatini
 
-👨‍⚕️ Sobre mí
+👨‍⚕️ Sobre mí:
+
 Soy Médico (UBA) con una Maestría en Neonatología (UCV) y una Maestría en Psicología Cognitiva (UBA). Actualmente estoy ampliando mis habilidades aprendiendo Python para aplicar análisis de datos, automatización y modelos cognitivos en el campo de la salud. Ademas estoy abordando conjuntamente el desarrollo de programación con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode](https://opencode.ai/es)
