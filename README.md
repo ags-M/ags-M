@@ -22,7 +22,7 @@ I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Co
 
 Soy Médico (UBA) con una Maestría en Neonatología (UCV) y una Maestría en Psicología Cognitiva (UBA). Actualmente estoy ampliando mis habilidades aprendiendo Python para aplicar análisis de datos, automatización y modelos cognitivos en el campo de la salud. 
 
-🤖 **Enfoque actual:** Abordando conjuntamente el desarrollo de programación con Inteligencia Artificial (Agentes de IA) dentro de [OpenCode](https://opencode.ai/es) 💻⚕️🇦🇷
+🤖 **Enfoque actual:** Abordando conjuntamente el desarrollo de programación con Inteligencia Artificial (Agentes de IA se llama: NOVA 🤖) dentro de [OpenCode](https://opencode.ai/es) 💻⚕️🇦🇷
 
 ---
 ### 🛠️ Stack Tecnológico
