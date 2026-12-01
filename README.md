@@ -25,8 +25,8 @@ Soy Médico (UBA) con una Maestría en Neonatología (UCV) y una Maestría en Ps
 🤖 **Enfoque actual:** Abordando conjuntamente el desarrollo de programación con Inteligencia Artificial (Agentes de IA) dentro de [OpenCode](https://opencode.ai/es) 💻⚕️🇦🇷
 
 ---
-### 🛠️ Stack & Intereses
-`Python` `Pandas` `Matplotlib` `Análisis de Datos Clínicos` `IA & Agentes (OpenCode)` `Salud Digital`
+### 🛠️ Stack Tecnológico
+`Python` `Pandas` `Matplotlib` `Análisis de Datos Clínicos` `IA y Agentes (OpenCode)` `Salud Digital`
 
 
 
