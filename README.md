@@ -8,6 +8,9 @@
 
 I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Cognitive Psychology (UBA). I am currently expanding my skill set by learning Python to apply data analysis, automation, and cognitive modeling in the healthcare field. I am also jointly addressing programming development with Artificial Intelligence (AI Agents) within [OpenCode](https://opencode.ai/).
 
+### 🛠️ Tech Stack & Interests
+`Python` `Pandas` `Matplotlib` `Clinical Data Analysis` `AI & Agents (OpenCode)` `Digital Health`
+
 ---
 
 <img src="https://flagcdn.com/w80/ar.png" alt="Bandera de Argentina" width="80">
