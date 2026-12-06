@@ -26,6 +26,9 @@ Please: see my [repositories](https://github.com/ags-M?tab=repositories)
 
 Soy Médico (UBA) con una Maestría en Neonatología (UCV) y una Maestría en Psicología Cognitiva (UBA). Actualmente estoy ampliando mis habilidades aprendiendo Python para aplicar análisis de datos, automatización y modelos cognitivos en el campo de la salud.
 
+Por favor: vea mis [repositorios](https://github.com/ags-M?tab=repositories)
+
+
 <img width="64" height="64" alt="ai" src="https://github.com/user-attachments/assets/0e3cb579-ff28-4d56-910d-d9763b8862bd" /> **Enfoque actual:
 
 ** Abordando conjuntamente el desarrollo de programación con Inteligencia Artificial (Mi Agente de IA se llama: NOVA 🤖) dentro de [OpenCode](https://opencode.ai/es) 💻⚕️🇦🇷
