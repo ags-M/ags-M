@@ -4,7 +4,7 @@
 
 👨‍⚕️ **About Me:**
 
-I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Cognitive Psychology (UBA). I am currently expanding my skill set by learning Python to apply data analysis, automation, and cognitive modeling. I am also jointly addressing programming development with Artificial Intelligence (My AI Agent is named: NOVA 🤖) within [OpenCode](https://opencode.ai/) 💻⚕️🇺🇸
+I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Cognitive Psychology (UBA). I am currently expanding my skill set by learning Python to apply data analysis, automation, and cognitive modeling. I am also jointly addressing programming development with Artificial Intelligence (My AI Agent is named: NOVA 🤖) within [OpenCode](https://opencode.ai/) 💻⚕️
 
 Please check my [repositories](https://github.com/ags-M?tab=repositories)
 
