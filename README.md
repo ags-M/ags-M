@@ -1,14 +1,5 @@
 
-## Hi there! 👋 
-**My name:** Alejandro Gustavo Sabatini
 
-👨‍⚕️ **About Me:**
-
-I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Cognitive Psychology (UBA). 
-I am currently expanding my skill set by learning Python to apply data analysis, automation, and cognitive modeling. 
-I am also jointly addressing programming development with Artificial Intelligence (My AI Agent is named: NOVA 🤖) within [OpenCode](https://opencode.ai/) 💻⚕️
-
-Please check my [repositories](https://github.com/ags-M?tab=repositories)
 
 <img width="64" height="64" alt="ai" src="https://github.com/user-attachments/assets/0e3cb579-ff28-4d56-910d-d9763b8862bd" />
 
