@@ -1,13 +1,5 @@
 
 
-
-<img width="64" height="64" alt="ai" src="https://github.com/user-attachments/assets/0e3cb579-ff28-4d56-910d-d9763b8862bd" />
-
-### 🛠️ Tech Stack & Interests
-`Python` `Pandas` `Matplotlib` `Clinical Data Analysis` `AI & Agents (OpenCode)` `Digital Health`
-
----
-
 <img src="https://flagcdn.com/w80/ar.png" alt="Bandera de Argentina" width="80">
 
 ## ¡Hola, hay alguien por ahí! 👋
