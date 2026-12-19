@@ -30,7 +30,7 @@ ________________________________________________________________________________
 
 
 
-<img width="150" height="110" alt="registro linux" src="https://github.com/user-attachments/assets/f2aabd00-b7e3-4094-b5b7-afc17d8d4466" />
+<img width="150" height="99" alt="registro linux" src="https://github.com/user-attachments/assets/f2aabd00-b7e3-4094-b5b7-afc17d8d4466" />
 
 
 
