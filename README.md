@@ -22,6 +22,19 @@ dentro de [OpenCode](https://opencode.ai/es) 💻⚕️🇦🇷
 ---
 ### 🛠️ Stack Tecnológico
 `Python` `Pandas` `Matplotlib` `Análisis de Datos Clínicos` `IA y Agentes (OpenCode)` `Salud Digital`
+
+___________________________________________________________________________________________________________________________________________
+
+
+
+
+
+
+
+
+
+<img width="1052" height="780" alt="vegito_fusion" src="https://github.com/user-attachments/assets/d911f808-5922-409c-945d-28b24b1e6f69" />
+
 ___________________________________________________________________________________________________________________________________________
 
 - Utilizo GNU-LINUX como Sistema Operativo.
