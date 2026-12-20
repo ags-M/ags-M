@@ -33,7 +33,8 @@ ________________________________________________________________________________
 
 
 
-<img width="1052" height="780" alt="vegito_fusion" src="https://github.com/user-attachments/assets/d911f808-5922-409c-945d-28b24b1e6f69" />
+<img width="1079" height="829" alt="vegito_fusion" src="https://github.com/user-attachments/assets/987bc974-9eff-4a9f-bfd4-796a0f2660c4" />
+
 
 ___________________________________________________________________________________________________________________________________________
 
