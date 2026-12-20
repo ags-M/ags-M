@@ -21,7 +21,7 @@ dentro de [OpenCode](https://opencode.ai/es) 💻⚕️🇦🇷
 
 ---
 ### 🛠️ Stack Tecnológico
-`Python` `Pandas` `Matplotlib` `Análisis de Datos Clínicos` `IA y Agentes (OpenCode)` `Salud Digital`
+`Python` `Pandas` `Matplotlib` `Análisis de Datos Clínicos` `IA y Agentes (OpenCode)` `y mucho mas`
 
 ___________________________________________________________________________________________________________________________________________
 
